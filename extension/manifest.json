@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "X 统一助手 Lite · 帖子流速",
+  "version": "0.1.0",
+  "description": "在 X 帖子下显示自发布以来的平均每小时浏览量。",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://x.com/*",
+        "https://twitter.com/*"
+      ],
+      "js": [
+        "suite/post-speed-core.js",
+        "suite/post-speed-content.js"
+      ],
+      "css": [
+        "suite/post-speed.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
