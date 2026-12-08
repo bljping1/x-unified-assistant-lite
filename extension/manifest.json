@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "X 统一助手 Lite",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "description": "在 X 上查看帖子浏览流速，并在撰写草稿时一键中译英。",
   "permissions": ["offscreen"],
   "background": {

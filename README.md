@@ -4,14 +4,14 @@
 
 ## 安装
 
-1. 从 [GitHub Releases](https://github.com/bljping1/x-unified-assistant-lite/releases) 下载 `x-unified-assistant-lite-v1.0.6.zip` 并解压。也可以下载源码并使用其中的 `extension` 目录。
+1. 从 [GitHub Releases](https://github.com/bljping1/x-unified-assistant-lite/releases) 下载 `x-unified-assistant-lite-v1.0.7.zip` 并解压。也可以下载源码并使用其中的 `extension` 目录。
 2. 打开 Chrome 的 `chrome://extensions` 或 Edge 的 `edge://extensions`，开启开发者模式。
 3. 点击「加载已解压的扩展程序」，选择直接包含 `manifest.json` 的 `extension` 目录。
 4. 刷新 X 页面。将鼠标悬停在流速徽章上，或用 Tab 键聚焦徽章，可查看计算说明。升级时用新版文件覆盖原来加载的 `extension` 目录，再到扩展管理页点击「重新加载」。
 
 ## 草稿中译英
 
-在 X 发帖、回复、引用、串帖或私信里输入中文，点击输入框下方的「中译英」。英文会填回当前草稿，可以继续编辑，也可点击「恢复中文」。发布或发送由你确认。
+在 X 发帖、回复、引用、串帖或私信里输入中文，点击发送或发布按钮旁的「中译英」。英文会替换整段草稿，可以继续编辑，也可点击「恢复中文」。发布或发送由你确认。
 
 安装包自带离线翻译模型，支持简繁中文。翻译在设备上运行，无需账号或 API Key。
 
